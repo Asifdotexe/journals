@@ -2,7 +2,7 @@
 layout: post
 title: "Reproducing: Deep Residual Learning for Image Recognition"
 author: Asif Sayyed
-date: 2026-12-06
+date: 2026-12-12
 excerpt: This blog is just documenting my understanding of the paper and just verbatim things I do while reproducing it.
 tags:
   - reproduce-papers
